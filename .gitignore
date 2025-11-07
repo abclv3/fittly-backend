@@ -19,3 +19,10 @@ target/
 
 # Runtime uploads (store elsewhere)
 uploads/
+
+node_modules/
+dist/
+.vite/
+.cache/
+.DS_Store
+.env
