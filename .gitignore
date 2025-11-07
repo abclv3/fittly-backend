@@ -1,0 +1,21 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Build
+/build/
+.gradle/
+out/
+target/
+
+# Logs
+*.log
+
+# Spring config (do not commit)
+**/application*.yml
+**/application*.properties
+
+# Runtime uploads (store elsewhere)
+uploads/
